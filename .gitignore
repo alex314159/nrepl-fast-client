@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temp files used by the client
+/tmp/repl-*.txt
+/tmp/repl-*.log
+/tmp/repl-*.pid
+
+# Test artifacts
+*.log
